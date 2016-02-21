@@ -1,5 +1,12 @@
      Automation for a Food Cooparative at Boğaziçi University
 #Table of Contents
+     1. Member Requirements
+     2. Product Requirements
+     3. Producer Requirements
+     4. Customer Requirements
+     5. System Requirements
+     6. Web ApplicationRequirements
+     7. System Administrator Reqiurements
 
 ##1. Member Requirements
 1.1. Members shall identify producers, and they shall sell / package / stock items if such a duty is assigned to them.   
