@@ -35,6 +35,7 @@
 ##5. Web Application Reqiurements
 5.1. Web application shall be implemented by using Java.  
 5.2. Database of the application shall be MySQL.  
+5.3. The webserver of the application shall be Apache Tomcat 8.0  
 
 
   
