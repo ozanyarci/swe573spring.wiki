@@ -99,11 +99,28 @@
 8.2. Database of the application shall be MySQL.  
 8.3. The web server of the application shall be Apache Tomcat 8.0  
 
+##Mockups
 
+* Main Page  
+
+![Main Page](http://s8.postimg.org/b2robgzqd/anasayfa.png)
+
+* Login Page
+
+![Login](http://s8.postimg.org/km1d4xn8l/login.png)
+
+* Product Page
+
+![Product](http://s8.postimg.org/cvukzskx1/product.png)
+
+* Producers
+
+![Producers](http://s8.postimg.org/y6s54231h/reticiler.png)
+
+* Producer Details
+
+![Producer Details](http://s8.postimg.org/6xgrpk1yd/reticiler_detay.png)
 
 
 
   
-
-
-
