@@ -63,6 +63,7 @@
 * Producer of the product.
 * Production detail information
 * Mean rating
+* Product photo
  
 5.2. Product shall have aspects which can be weight(in kgs), or size(in metric system) or quantity.  
 5.3. Product shall have detailed information about how it was produced, such as organic, free range  
