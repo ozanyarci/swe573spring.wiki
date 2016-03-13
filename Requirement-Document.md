@@ -78,6 +78,7 @@
 * Address
 * Rating of the producer
 * Social accounts of producer (twitter, facebook, instagram) 
+* List of products that are produced.
 
 6.2. Producer shall have type property which gives information about himself/herself such as individual, group, or other cooperative.  
 6.3. Producer shall have a mean rating which is not updatable by himself/herself. 
